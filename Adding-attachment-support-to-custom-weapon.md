@@ -4,7 +4,7 @@ _The package will be updated when more attachments will be added._
 **Adding the prefabs to the correct places in the hierarchy:**
 * Place the "Attachments" and the "SightPos" prefabs inside of the root of the weapon (top Gameobject in the hierarchy).
 * Place the "SilencerPos" prefab inside the "Position These Objects" gameobject that all weapons should already have.
-* Lastly, position the "SilencerPos" and "SightPos" prefabs to the desired position.
+* Lastly, position the "SilencerPos" and "SightPos" prefabs to the desired position. **(Remove the "SightModel" object from the "SightPos" prefab after you're done positioning the sight.)**
 ***
 
 **Choosing the attachments compatible with the weapon:**
